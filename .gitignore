@@ -1,7 +1,94 @@
-.vs/
+# =============================
+# EasyRest WPF Project - .gitignore
+# =============================
+
+# Build output folders
 bin/
 obj/
+out/
+
+# Visual Studio
+.vs/
+*.suo
 *.user
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.iml
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+project.lock.json
+project.fragment.lock.json
+
+# Log and cache
+*.log
+*.tlog
 *.cache
-Bestellungen/
+*.temp
+*.tmp
+
+# Backup files
+*~
+*.bak
+*.old
+*.orig
+
+# Publish output
+publish/
+*.publish.xml
+
+# Test results
+TestResults/
+*.trx
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# User-specific files
+*.vscode/
+.vscode/
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+*.userprefs
+*.rsuser
+
+# WPF / EasyRest specific
 Rechnungen/
+Bestellungen/
+GespeicherteBestellungen/
+ArtikelList.txt
+artikel.json
+
+# Temporary local data
+*.sqlite
+*.db
+*.mdf
+*.ldf
+
+# Crash dumps
+*.stackdump
+*.dmp
+
+# OneDrive sync leftovers
+*.lnk
+~$*
+OneDriveTemp/
+OneDriveCloudTemp/
+
+# GitHub-related
+.gitignore
