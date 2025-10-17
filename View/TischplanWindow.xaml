@@ -1,0 +1,82 @@
+﻿<Window x:Class="WPF_EasyRest.View.TischplanWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="clr-namespace:WPF_EasyRest.ViewModels"
+        xmlns:model="clr-namespace:WPF_EasyRest.Models"
+        Title="Tischplan - EasyRest"
+        Height="700" Width="1000"
+        WindowStartupLocation="CenterScreen"
+        Background="RosyBrown"
+        FontFamily="Consolas" FontWeight="Bold">
+
+    <Window.DataContext>
+        <vm:TischplanViewModel/>
+    </Window.DataContext>
+
+    <DockPanel Margin="15">
+
+        <!-- Überschrift -->
+        <TextBlock Text="Tischübersicht"
+                   FontSize="26"
+                   FontWeight="Bold"
+                   Foreground="Black"
+                   DockPanel.Dock="Top"
+                   HorizontalAlignment="Center"
+                   Margin="0,0,0,20"/>
+
+        <!-- Schließen / Zurück -->
+        <StackPanel DockPanel.Dock="Bottom"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Right"
+                    Margin="0,15,0,0">
+            <Button Content="Schließen"
+                    Width="140"
+                    Height="35"
+                    FontWeight="Bold"
+                    Background="OrangeRed"
+                    BorderBrush="Black"
+                    BorderThickness="4"
+                    Cursor="Hand"
+                    Click="Schließen_Click"/>
+        </StackPanel>
+
+        <!-- Tischraster -->
+        <Border Background="Wheat"
+                CornerRadius="8"
+                BorderBrush="Black"
+                BorderThickness="4"
+                Padding="20">
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <ItemsControl ItemsSource="{Binding Tische}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <UniformGrid Rows="5" Columns="8" Margin="1"/>
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate DataType="{x:Type model:Tisch}">
+                            <Button Click="TischButton_Click"
+                                    BorderBrush="Brown"
+                                    BorderThickness="3"
+                                    Margin="2"
+                                    Padding="1"
+                                    Cursor="Hand"
+                                    Width="95" 
+                                    Height="70" Background="White" FontStyle="Italic" HorizontalAlignment="Center" VerticalAlignment="Center">
+                                <StackPanel>
+                                    <TextBlock Text="{Binding Name}" 
+                                               FontWeight="Bold"
+                                               FontSize="16"
+                                               HorizontalAlignment="Center"
+                                               Foreground="Black"
+                                               />
+                                </StackPanel>
+                            </Button>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </ScrollViewer>
+        </Border>
+    </DockPanel>
+</Window>

@@ -1,0 +1,442 @@
+[
+  {
+    "Name": "Vorspeisen",
+    "Unterkategorien": [
+      {
+        "Name": "Salate",
+        "ArtikelListe": [
+          {
+            "PLU": 10,
+            "Name": "Gemischter Salat",
+            "Preis": 6.50
+          },
+          {
+            "PLU": 11,
+            "Name": "Rohkost Salat",
+            "Preis": 5.50
+          },
+          {
+            "PLU": 12,
+            "Name": "Tomatensalat",
+            "Preis": 5.50
+          },
+          {
+            "PLU": 13,
+            "Name": "Gurkensalat",
+            "Preis": 5.50
+          },
+          {
+            "PLU": 14,
+            "Name": "Blattsalat",
+            "Preis": 5.50
+          },
+          {
+            "PLU": 15,
+            "Name": "Karottensalat",
+            "Preis": 5.50
+          },
+          {
+            "PLU": 16,
+            "Name": "Kartoffelsalat",
+            "Preis": 7.50
+          }
+        ]
+      },
+      {
+        "Name": "Suppen",
+        "ArtikelListe": [
+          {
+            "PLU": 20,
+            "Name": "Gem�sesuppe",
+            "Preis": 6.50
+          },
+          {
+            "PLU": 21,
+            "Name": "H�hnersuppe",
+            "Preis": 6.50
+          },
+          {
+            "PLU": 22,
+            "Name": "Rindfleischsuppe",
+            "Preis": 7.50
+          },
+          {
+            "PLU": 23,
+            "Name": "Fischsuppe",
+            "Preis": 8.50
+          },
+          {
+            "PLU": 24,
+            "Name": "K�rbissuppe",
+            "Preis": 6.50
+          },
+          {
+            "PLU": 25,
+            "Name": "Tomatensuppe",
+            "Preis": 6.50
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Hauptgerichte",
+    "Unterkategorien": [
+      {
+        "Name": "Fleischgerichte",
+        "ArtikelListe": [
+          {
+            "PLU": 30,
+            "Name": "Rindersteak",
+            "Preis": 28.50
+          },
+          {
+            "PLU": 31,
+            "Name": "Schweinebraten",
+            "Preis": 24.50
+          },
+          {
+            "PLU": 32,
+            "Name": "H�hnchenbrust",
+            "Preis": 23.50
+          },
+          {
+            "PLU": 33,
+            "Name": "Lammkotelett",
+            "Preis": 28.50
+          },
+          {
+            "PLU": 34,
+            "Name": "Kalbsschnitzel",
+            "Preis": 28.50
+          },
+          {
+            "PLU": 35,
+            "Name": "Hackbraten",
+            "Preis": 25.50
+          },
+          {
+            "PLU": 36,
+            "Name": "Rinderroulade",
+            "Preis": 26.50
+          },
+          {
+            "PLU": 37,
+            "Name": "Schweinefilet",
+            "Preis": 26.50
+          }
+        ]
+      },
+      {
+        "Name": "Fischgerichte",
+        "ArtikelListe": [
+          {
+            "PLU": 40,
+            "Name": "Lachsfilet",
+            "Preis": 27.50
+          },
+          {
+            "PLU": 41,
+            "Name": "Forelle",
+            "Preis": 26.50
+          },
+          {
+            "PLU": 42,
+            "Name": "Kabeljau",
+            "Preis": 25.50
+          },
+          {
+            "PLU": 43,
+            "Name": "Scholle",
+            "Preis": 24.50
+          },
+          {
+            "PLU": 44,
+            "Name": "Thunfisch",
+            "Preis": 23.50
+          },
+          {
+            "PLU": 45,
+            "Name": "Garnelen",
+            "Preis": 29.50
+          }
+        ]
+      },
+      {
+        "Name": "Vegetarische Gerichte",
+        "ArtikelListe": [
+          {
+            "PLU": 50,
+            "Name": "Gem�seauflauf",
+            "Preis": 16.50
+          },
+          {
+            "PLU": 51,
+            "Name": "Spinatlasagne",
+            "Preis": 15.50
+          },
+          {
+            "PLU": 52,
+            "Name": "Ratatouille",
+            "Preis": 12.50
+          },
+          {
+            "PLU": 53,
+            "Name": "Gem�securry",
+            "Preis": 14.50
+          }
+        ]
+      },
+      {
+        "Name": "Beilagen",
+        "ArtikelListe": [
+          {
+            "PLU": 60,
+            "Name": "Pommes Frites",
+            "Preis": 5.50
+          },
+          {
+            "PLU": 61,
+            "Name": "Kartoffelp�ree",
+            "Preis": 4.50
+          },
+          {
+            "PLU": 62,
+            "Name": "Reis",
+            "Preis": 4.50
+          },
+          {
+            "PLU": 63,
+            "Name": "Nudeln",
+            "Preis": 4.50
+          },
+          {
+            "PLU": 64,
+            "Name": "Gem�se",
+            "Preis": 5.50
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Desserts",
+    "Unterkategorien": [
+      {
+        "Name": "Hausgemacht",
+        "ArtikelListe": [
+          {
+            "PLU": 70,
+            "Name": "Apfelstrudel",
+            "Preis": 6.50
+          },
+          {
+            "PLU": 71,
+            "Name": "Creme Brulee",
+            "Preis": 9.50
+          },
+          {
+            "PLU": 72,
+            "Name": "Mousse Chocolat",
+            "Preis": 8.50
+          }
+        ]
+      },
+      {
+        "Name": "Internationale",
+        "ArtikelListe": [
+          {
+            "PLU": 73,
+            "Name": "Tiramisu",
+            "Preis": 7.50
+          },
+          {
+            "PLU": 74,
+            "Name": "Panna Cotta",
+            "Preis": 6.50
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Getr�nke",
+    "Unterkategorien": [
+      {
+        "Name": "Bier",
+        "ArtikelListe": [
+          {
+            "PLU": 100,
+            "Name": "Pils 0,3l",
+            "Preis": 3.50
+          },
+          {
+            "PLU": 101,
+            "Name": "Pils 0,5l",
+            "Preis": 4.80
+          },
+          {
+            "PLU": 102,
+            "Name": "Weizenbier 0,3l",
+            "Preis": 3.50
+          },
+          {
+            "PLU": 103,
+            "Name": "Weizenbier 0,5l",
+            "Preis": 4.80
+          },
+          {
+            "PLU": 104,
+            "Name": "Naturtr�bes Bier 0,3l",
+            "Preis": 3.50
+          },
+          {
+            "PLU": 105,
+            "Name": "Naturtr�bes Bier 0,5l",
+            "Preis": 4.80
+          },
+          {
+            "PLU": 106,
+            "Name": "Dunkel 0,3l",
+            "Preis": 3.50
+          }
+        ]
+      },
+      {
+        "Name": "Wein",
+        "ArtikelListe": [
+          {
+            "PLU": 110,
+            "Name": "Rotwein 0,1l",
+            "Preis": 4.20
+          },
+          {
+            "PLU": 111,
+            "Name": "RotweinTr 0,1l",
+            "Preis": 4.20
+          },
+          {
+            "PLU": 112,
+            "Name": "Wei�wein 0,1l",
+            "Preis": 4.20
+          },
+          {
+            "PLU": 113,
+            "Name": "Wei�weinTr 0,1l",
+            "Preis": 4.20
+          },
+          {
+            "PLU": 114,
+            "Name": "Ros�wein 0,1l",
+            "Preis": 4.20
+          },
+          {
+            "PLU": 115,
+            "Name": "Sekt 0,1l",
+            "Preis": 4.20
+          }
+        ]
+      },
+      {
+        "Name": "Softdrinks",
+        "ArtikelListe": [
+          {
+            "PLU": 120,
+            "Name": "Cola 0,33l",
+            "Preis": 2.90
+          },
+          {
+            "PLU": 121,
+            "Name": "Fanta 0,33l",
+            "Preis": 2.90
+          },
+          {
+            "PLU": 122,
+            "Name": "Sprite 0,33l",
+            "Preis": 2.90
+          },
+          {
+            "PLU": 123,
+            "Name": "Spezi 0,33l",
+            "Preis": 2.90
+          }
+        ]
+      },
+      {
+        "Name": "Mineralwasser",
+        "ArtikelListe": [
+          {
+            "PLU": 130,
+            "Name": "Sprudelwasser 0,5l",
+            "Preis": 2.50
+          },
+          {
+            "PLU": 131,
+            "Name": "Sprudelwasser 1l",
+            "Preis": 3.50
+          },
+          {
+            "PLU": 132,
+            "Name": "Stillwasser 0,5l",
+            "Preis": 2.50
+          },
+          {
+            "PLU": 133,
+            "Name": "Stillwasser 1l",
+            "Preis": 3.50
+          }
+        ]
+      },
+      {
+        "Name": "Saft Pur",
+        "ArtikelListe": [
+          {
+            "PLU": 140,
+            "Name": "Apfelsaft 0,33l",
+            "Preis": 2.90
+          },
+          {
+            "PLU": 141,
+            "Name": "Orangensaft 0,33l",
+            "Preis": 2.90
+          },
+          {
+            "PLU": 142,
+            "Name": "Traubensaft 0,33l",
+            "Preis": 2.90
+          },
+          {
+            "PLU": 143,
+            "Name": "Multivitaminsaft 0,33l",
+            "Preis": 2.90
+          }
+        ]
+      },
+      {
+        "Name": "Warme Getr�nke",
+        "ArtikelListe": [
+          {
+            "PLU": 200,
+            "Name": "Espresso",
+            "Preis": 2.60
+          },
+          {
+            "PLU": 201,
+            "Name": "Capuccino",
+            "Preis": 3.40
+          },
+          {
+            "PLU": 202,
+            "Name": "Latte Macchiato",
+            "Preis": 3.80
+          },
+          {
+            "PLU": 203,
+            "Name": "Irish Coffee",
+            "Preis": 6.80
+          }
+        ]
+      }
+    ]
+  }
+]
